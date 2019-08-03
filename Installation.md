@@ -1,4 +1,3 @@
-## Installation
 PIP to install cobra globally. For Linux sudo may be required.
 ```
 pip install eth-cobra
