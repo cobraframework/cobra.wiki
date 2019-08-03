@@ -1,4 +1,4 @@
-**Auther** _Meheret Tesfaye_ 
-<p style="text-align: center; margin-top: 100px">
+<p align="center">
+ Auther Meheret Tesfaye<br>
  @2019, Cobra Framework
 </p>
