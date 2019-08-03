@@ -2,6 +2,7 @@ PIP to install cobra globally. For Linux sudo may be required.
 ```
 pip install eth-cobra
 ```
+Or install from PyPI https://pypi.org/project/eth-cobra
 
 ## Requirements
 This library requires the `solc` executable to be present.
