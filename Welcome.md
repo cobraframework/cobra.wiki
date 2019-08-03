@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/cobraframework/cobra/master/cobra.png" width="225" style="margin-bottom: 15px">
+<p style="margin-bottom: 15px">
+ <img src="https://raw.githubusercontent.com/cobraframework/cobra/master/cobra.png" width="225">
+</p>
 
 [![Build Status](https://travis-ci.com/cobraframework/cobra.svg?branch=master)](https://travis-ci.com/cobraframework/cobra)
 ![PyPI Python Version](https://img.shields.io/pypi/pyversions/eth-cobra.svg)
@@ -8,8 +10,7 @@
 
 ---
 
-A fast, flexible and simple development environment framework for Ethereum smart contract, testing and 
-deployment on Ethereum virtual machine(EVM).
+A fast, flexible and simple development environment framework for Ethereum smart contract, testing and deployment on Ethereum virtual machine(EVM).
 
 With cobra you can get built-in smart contract compilation, linking, deployment, binary management, 
 automated contract testing with Unittest and PyTest frameworks, scriptable deployment & migrations framework 
