@@ -1,7 +1,5 @@
 <p style="margin-bottom: 15px">
- <kbd>
   <img src="https://raw.githubusercontent.com/cobraframework/cobra/master/docs/images/COBRA%20BANNER%20YEAR.png">
- </kbd>
 </p>
 
 [![Build Status](https://travis-ci.com/cobraframework/cobra.svg?branch=master)](https://travis-ci.com/cobraframework/cobra)
