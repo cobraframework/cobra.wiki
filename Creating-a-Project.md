@@ -1,7 +1,7 @@
 The first step is to create a Cobra project. You can start working on your new project right away, but 
 chances are you’ll need to clean up some of the existing project information before you do.
 
-You probably use the mkdir command to create a directory, and then the cd command to change to that 
+You probably use the `mkdir` command to create a directory, and then the `cd` command to change to that 
 directory right after.
 
 ```commandline
