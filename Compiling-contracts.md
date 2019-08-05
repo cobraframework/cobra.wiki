@@ -20,4 +20,5 @@ cobra compile --more
 ## Build artifacts
 
 All compiled artifact contracts will have a file extension of `json` object. Artifacts of your compilation will be placed in the `artifact_path` directory from `cobra.yaml`, relative to your project root. (This directory will be created if it does not exist.) 
+
 These artifacts are integral to the inner workings of Cobra, and they play an important part in the successful deployment of your application. You should not edit these files as they'll be overwritten by contract compilation and deployment. See cobra compile configuration.
