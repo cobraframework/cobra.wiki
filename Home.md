@@ -1,5 +1,5 @@
 <p style="margin-bottom: 15px">
-  <img width="500" src="https://raw.githubusercontent.com/cobraframework/cobra/cobra/docs/images/HEADR%20COBRA.png">
+  <img width="500" src="https://raw.githubusercontent.com/cobraframework/cobra/cobra/docs/images/HEADER%20COBRA.png">
 </p>
 
 [![Build Status](https://travis-ci.com/cobraframework/cobra.svg?branch=master)](https://travis-ci.com/cobraframework/cobra)
